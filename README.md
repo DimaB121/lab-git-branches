@@ -1,1 +1,3 @@
-# lab-git-branches
+# lab-git-branches## Приветствие
+Этот файл добавлен в ветке featire/greeting.
+Работу выполнил: Баимов Д., группа 26/3.
